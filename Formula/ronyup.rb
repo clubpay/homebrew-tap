@@ -1,28 +1,28 @@
 class Ronyup < Formula
   desc "CLI for scaffolding RonyKIT workspaces, features, and MCP tooling"
   homepage "https://github.com/clubpay/ronykit/tree/main/ronyup"
-  version "0.6.8"
+  version "0.6.10"
   license "BSD-3-Clause"
 
   on_macos do
     on_intel do
-      url "https://github.com/clubpay/ronykit/releases/download/ronyup%2Fv0.6.8/ronyup_0.6.8_darwin_amd64.tar.gz"
-      sha256 "a7e4c1d1bf53856d4cefb753e66260ae7f3d1ac7314b4de60a7fba2d718ecbfa"
+      url "https://github.com/clubpay/ronykit/releases/download/ronyup%2Fv0.6.10/ronyup_0.6.10_darwin_amd64.tar.gz"
+      sha256 "2054b35c4e3cae7a62bbc7c5435f798312fc82a731aa56ec20e4335712b34f08"
     end
     on_arm do
-      url "https://github.com/clubpay/ronykit/releases/download/ronyup%2Fv0.6.8/ronyup_0.6.8_darwin_arm64.tar.gz"
-      sha256 "97800bb5fdd9f376a5d20f752f0fe1df2f51c95481e90bcf10d5f70dd9b34b2d"
+      url "https://github.com/clubpay/ronykit/releases/download/ronyup%2Fv0.6.10/ronyup_0.6.10_darwin_arm64.tar.gz"
+      sha256 "986069234b700282f53da9750517a9d3fb17687dccbcb07ff6001060a4cbd6db"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/clubpay/ronykit/releases/download/ronyup%2Fv0.6.8/ronyup_0.6.8_linux_amd64.tar.gz"
-      sha256 "f64af0f47d26683ecf1b6a922cbfff986c26c1793339fa63386c4eb380166bf2"
+      url "https://github.com/clubpay/ronykit/releases/download/ronyup%2Fv0.6.10/ronyup_0.6.10_linux_amd64.tar.gz"
+      sha256 "51f16e80751f945c5914fb17e60cec12335c59d80b3c7797cc95fea4a9234a44"
     end
     on_arm do
-      url "https://github.com/clubpay/ronykit/releases/download/ronyup%2Fv0.6.8/ronyup_0.6.8_linux_arm64.tar.gz"
-      sha256 "18cf37a08a5275632e871f61cb6ff3d6d627eb8567ee3bd18d9e91d2a8bb18ba"
+      url "https://github.com/clubpay/ronykit/releases/download/ronyup%2Fv0.6.10/ronyup_0.6.10_linux_arm64.tar.gz"
+      sha256 "d93b4390e4f263155bc5e6953a0c1dcbc9b73b92f4ebbdc6466ec1bf573dbb4d"
     end
   end
 
